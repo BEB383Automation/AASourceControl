@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Bash(git *)",
+      "Bash(pwsh *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '📚 AASourceControl Learning Environment' && echo 'Branch:' $(git branch --show-current 2>/dev/null || echo 'unknown') && echo 'See learning-guide.md to get started'"
+          }
+        ]
+      }
+    ]
+  }
+}
